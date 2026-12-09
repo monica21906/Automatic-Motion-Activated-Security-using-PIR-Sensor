@@ -60,11 +60,49 @@ Step 7: Save Your Work
 
 
 # Code:
+```
+#define PIR_PIN 2
+#define LED_PIN 13
 
+int motionState = LOW;
+
+void setup()
+{
+    pinMode(PIR_PIN, INPUT);
+
+    pinMode(LED_PIN, OUTPUT);
+
+    digitalWrite(LED_PIN, LOW);
+
+    Serial.begin(9600);
+}
+
+void loop()
+{
+    motionState = digitalRead(PIR_PIN);
+
+    if (motionState == HIGH)
+    {
+        digitalWrite(LED_PIN, HIGH);
+        Serial.println("Motion Detected!");
+    }
+    else
+    {
+
+        digitalWrite(LED_PIN, LOW);
+        Serial.println("No Motion");
+    }
+
+    delay(200);
+}
+```
 
 
 # Output:
+<img width="1230" height="701" alt="image" src="https://github.com/user-attachments/assets/065bd1f0-a367-446c-a7a3-0e6b0aaa2e39" />
 
+# SOFTWARE OUTPUT:
+<img width="738" height="776" alt="image" src="https://github.com/user-attachments/assets/ff062b01-2329-4da5-8717-c8ce8ad53f80" />
 
 
 
