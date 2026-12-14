@@ -1,8 +1,10 @@
 # Automatic-Motion-Activated-Security-using-PIR-Sensor
 ## AIM:
-             To detect motion using a PIR sensor connected to an Arduino and trigger an LED (using the built-in LED) when motion is sensed.
+
+To detect motion using a PIR sensor connected to an Arduino and trigger an LED (using the built-in LED) when motion is sensed.
              
 ## Hardware / Software Tools required:
+
 1.	 Arduino Uno R3 – 1 No
 2.	PIR Sensor – 1 No
 3.	LED (in-built on Arduino pin 13) – 1 No
@@ -11,6 +13,10 @@
 6.	Jumper wires – As required
 7.	USB Cable – 1 No (for uploading code and powering Arduino)
 8.	Computer with Tinkercad or Arduino IDE installed
+
+## CIRCUIT DIAGRAM:
+
+<img width="865" height="600" alt="image" src="https://github.com/user-attachments/assets/45aa2d1d-dd4e-4a0b-9a8f-b1ea1c66e365" />
 
 ## Theory:
 
@@ -99,12 +105,7 @@ void loop()
 
 
 # Output:
-<img width="1230" height="701" alt="image" src="https://github.com/user-attachments/assets/065bd1f0-a367-446c-a7a3-0e6b0aaa2e39" />
-
-# SOFTWARE OUTPUT:
-<img width="738" height="776" alt="image" src="https://github.com/user-attachments/assets/ff062b01-2329-4da5-8717-c8ce8ad53f80" />
-
-
+<img width="673" height="891" alt="image" src="https://github.com/user-attachments/assets/d7cc286b-2edb-4b1d-baf1-dbe50e78d984" />
 
 # Result:
 The PIR sensor successfully detected motion and triggered the Arduino to turn ON the built-in LED. The LED remained OFF when no motion was present, confirming correct circuit and code functionality.
